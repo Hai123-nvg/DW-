@@ -10,7 +10,7 @@ Deadwood Township is an independently created project inspired by the top-down s
 
 ## Technology
 
-- **Platform:** A self-contained HTML file using HTML5, CSS3, and JavaScript (ES6+); no installation or server is required.
+- **Platform and languages:** A self-contained HTML file using HTML5 and CSS3, with TypeScript bundled as JavaScript (ES6+) for the browser. No installation or server is required.
 - **Rendering:** HTML Canvas 2D with a custom isometric renderer (`IsoRenderer`), including day/night lighting, dynamic shadows, and roof/visibility handling.
 - **Graphics:** Procedurally drawn sprite atlas for characters, zombies, vehicles, interiors, and vegetation, generated with canvas APIs rather than separate image files.
 - **UI:** React and ReactDOM with Tailwind CSS v4.
